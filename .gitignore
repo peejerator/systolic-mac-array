@@ -1,0 +1,23 @@
+# Vivado generated outputs
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+xsim.dir/
+
+# Logs and journals
+*.log
+*.jou
+
+# Backup and zip artifacts
+*.bak
+*.zip
+
+# Bitstream (binary, large, regenerate from impl run)
+*.bit
+*.bin
+
+# Vivado waveform databases
+*.wdb
+*.vcd
